@@ -1,0 +1,87 @@
+.categories {
+    width: 23%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.categories__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.categories__conts {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, .05);
+    margin-bottom: 30px;
+    padding: 10% 0;
+    border-radius: 10px;
+}
+
+
+.categories__innerCont {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.categories__title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: white;
+}
+
+.categories__checkboxCont {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.categories__sliderText {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.categories__minMaxCont {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.categories__minMaxInput {
+    width: 30%;
+}
+
+.categories__minMax {
+    color: var(--dark-body-font-color);
+}
+
+.categories__sliderIcon {
+    color: var(--primary-color) !important;
+}
+
+
+@media screen and (max-width:850px) {
+    .categories {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .categories__title {
+        margin-bottom: 20px;
+    }
+}
+
+

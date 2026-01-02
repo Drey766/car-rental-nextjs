@@ -1,0 +1,440 @@
+.carBody {
+    width: 100%;
+    height: max-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.carBody__container {
+    width: 80%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__imagesCont {
+    width: 45%;
+}
+
+.carBody__mainImageCont {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carBody__mainImage {
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.carBody__images {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.carBody__image {
+    width: 23%;
+}
+
+/*details 2 */ 
+
+.carBody__details1 {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__details1Cont {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__carInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__carName {
+    text-align: left;
+    font-family: var(--title-font);
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: white;
+}
+
+.carBody__carDetails {
+    text-align: left;
+    color: var(--dark-body-font-color);
+}
+
+
+
+.carBody__specifications {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__specificationsTitle {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.carBody__specification {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--dark-body-font-color);
+}
+
+.carBody__span1, .carBody__span2 {
+    width: 50%;
+    text-align: left;
+    font-weight: 500;
+}
+
+.carBody__span1 {
+    color: var(--dark-body-font-color);
+}
+
+.carBody__span2 {
+    color: white;
+}
+
+.carbody__features {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.carBody__featuresTitle {
+    text-align: left;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: var(--title-font);
+    color: white;
+    margin-bottom: 20px;
+}
+
+.carbody__feature {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.carbody__tick {
+    margin-right: 10px;
+    color: var(--secondary-color);
+    font-weight: 900 !important;
+    font-size: 1rem !important;
+}
+
+.carBody__featureName {
+    color: var(--dark-body-font-color);
+    font-size: 1rem;
+}
+
+
+
+/*detais 2 */
+.carBody__details2 {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__priceCont {
+    height: 20vh;
+    width: 100%;
+    background-color: rgba(30, 30, 30, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.carBody__priceName {
+    font-size: 1.1rem;
+    color: var(--dark-body-font-color);
+}
+
+.carBody__price {
+    font-size: 3rem;
+    font-weight: 600;
+    line-height: normal;
+    color: white;
+}
+
+.carBody__bookingCont {
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 2px rgba(30, 30, 30, 1);
+    padding: 10% 0;
+}
+
+.carBody__bookingContainer {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__bookingTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: var(--title-font);
+    color: white;
+    margin-bottom: 30px;
+}
+
+.carBody__bookingForm {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__bookingDivs {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.carBody__label {
+    color: white;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.carbody__bookingInput {
+    border: 1px solid light-dark(rgb(118, 118, 118), rgb(133, 133, 133));
+    outline: none;
+    padding: 10px 10px;
+    color: white !important;
+    
+}
+
+.carbody__bookingInput::placeholder {
+    height: 30px !important;
+    color: white !important;
+}
+
+.css-bz5ng3-MuiInputBase-root-MuiInput-root::after {
+    border-color: var(--secondary-color) !important;
+}
+
+.MuiInputBase-input::placeholder {
+    color: var(--dark-body-font-color) !important;
+}
+
+
+
+.carbody__bookingCalendar {
+    color: var(--dark-body-font-color) !important; 
+    border: 1px solid light-dark(rgb(118, 118, 118), rgb(133, 133, 133));
+    width: 100% !important;
+    padding: 10px 10px;
+}
+
+
+
+
+.carBody__bookingButton {
+    width: 100% !important;
+    color: white !important;
+    font-weight: 600 !important;
+    background-color: var(--primary-color) !important;
+}
+
+.custom-date-input::-webkit-calendar-picker-indicator {
+    color: red !important;
+    filter: invert(41%) sepia(93%) hue-rotate(61deg) saturate(1213%) brightness(103%) contrast(102%);
+}
+
+
+
+.carBody__shareContainer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 2px rgba(30, 30, 30, 1);
+    padding: 10% 0;
+    margin-top: 30px;
+}
+
+.carBody__shareCont {
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.carBody__shareTitle {
+    font-size: 1.4rem;
+    font-weight: 600;
+    font-family: var(--title-font);
+    text-align: left;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.careBody__shareIcons {
+    width: 100%;
+    height: 11vh;
+    display: grid;
+    grid-template-columns: repeat(4, 8fr);
+    row-gap: 10px;
+    column-gap: 10px;
+}
+
+.careBody__shareIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white !important;
+    border-radius: 5px;
+
+}
+
+
+
+.twitter {
+    background: rgb(93, 202, 238);
+}
+
+.facebook {
+    background: navy;
+}
+
+.reddit {
+    background: darkorange;
+}
+
+.linkedIn {
+    background: darkblue;
+}
+
+.pinterest {
+    background: darkred;
+}
+
+.x {
+    background: black;
+}
+
+.instagram {
+    background: rgb(197, 109, 2);
+}
+
+.email {
+    background: darkgreen;
+}
+
+
+.react-multi-carousel-dot-list {
+    position: relative !important;
+}
+
+.customDot {
+    height: 100px !important;
+    width: 150px !important;
+    filter: brightness(0.3);
+    border: none !important;
+    outline: none !important;
+}
+
+.customDot:active {
+    border: none !important;
+    outline: none !important;
+}
+
+.customDot.active {
+    filter: none;
+}
+
+
+
+@media screen and (max-width: 850px) {
+    .carBody__container {
+        flex-direction: column;
+    }
+
+    .carBody__imagesCont {
+        width: 100%;
+        margin-bottom: 50px;
+    }
+
+    .carBody__details1 {
+        width: 100%;
+    }
+
+    .carBody__details2 {
+        width: 100%;
+    }
+
+    .carBody__details1Cont {
+        width: 100%;
+        margin-bottom: 50px;
+    }
+
+    .carBody__bookingForm {
+        width: 100%;
+    }
+
+    .carbody__bookingInput {
+        width: 100% !important;
+    }
+
+    .carBody__bookingDivs {
+        width: 100% !important;
+    }
+
+    .carbody__bookingCalendar {
+        width: 100%;
+    }
+
+    
+}
+
+@media screen and (max-width: 450px) {
+    .carBody__price {
+        font-size: 2.9rem;
+        line-height: 40px;
+    }
+}
+
+

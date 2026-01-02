@@ -1,0 +1,124 @@
+.news {
+    width: 31%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.news__image {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.news__dateCont {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 13%;
+    height: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: var(--primary-color);
+    border-radius: 5px;
+    padding: 5px;
+    color: white;
+}
+
+.news__date {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.news__month {
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.news__cont {
+    width: 100%;
+    height: 50%;
+    position: absolute;
+    bottom: 10%;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.news__container {
+    position: absolute;
+    top: 0;
+    width: 90%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-color-dark);
+    border-bottom: 2px solid var(--secondary-color);
+    border-radius: 7px;
+}
+
+.news__container2 {
+    width: 90%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    
+}
+
+.news__text {
+    width: 90%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.news__title {
+    text-align: left;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+}
+
+.news__p {
+    text-align: left;
+}
+
+.news__button {
+    width: 120px;
+    border: 2px solid var(--gray-color) !important;
+    font-size: .7rem !important;
+    color: white !important;
+    font-weight: 800 !important;
+}
+
+
+
+@media screen and (max-width:850px) {
+    .news {
+        width: 100%;
+        height: 600px;
+        margin-bottom: 30px;
+    }
+}
+
+@media screen and (max-width:450px) {
+    .news__dateCont {
+        width: 20%;
+    }
+}
+

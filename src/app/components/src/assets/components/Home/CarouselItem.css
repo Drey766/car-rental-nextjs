@@ -1,0 +1,77 @@
+.carouselItem {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-size: contain;
+}
+
+.carouselItem__imgCont {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+@keyframes imageAnimation {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.carouselItem__img {
+    filter: brightness(0.6) !important;
+    animation: imageAnimation 0.5s forwards;
+    object-fit: cover !important;
+    height: 100% !important;
+    width: 100%;
+}
+
+.carouselItem__text {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    z-index: 9 !important;
+}
+
+.carouselItem__title {
+    margin: 10px 0px;
+    font-size: 4.3rem;
+    font-weight: 600 !important;
+}
+
+.carouselItem__p {
+    margin: 0px 0;
+}
+
+.carouselItem__button {
+    color: white !important;
+    border: 1px solid white !important;
+    width: 120px;
+    font-weight: 700 !important;
+    margin-top: 30px !important;
+    background-color: transparent;
+}
+
+@media screen and (max-width: 450px) {
+    .carouselItem {
+        align-items: center;
+    }
+    
+    .carouselItem__title {
+        width: 80%;
+    }
+
+    .carouselItem__p {
+        width: 80%;
+    }
+}

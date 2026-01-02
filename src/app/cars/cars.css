@@ -1,0 +1,20 @@
+.cars__mainContainer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.cars__cont {
+    width: 80%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+@media screen and (max-width:850px) {
+    .cars__cont {
+        flex-direction: column;
+    }
+}

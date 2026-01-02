@@ -1,0 +1,45 @@
+.carsList {
+    width: 77%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.carsList__cont {
+    width: 95%;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    row-gap: 30px;
+    column-gap: 10px;
+}
+
+.carList__card {
+    width: 100%;
+
+}
+
+.carlist__cordCont {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (max-width: 850px) {
+    .carsList {
+        width: 100%;
+    }
+    .carsList__cont {
+        grid-template-columns: 48% 48%;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .carsList__cont {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+}
